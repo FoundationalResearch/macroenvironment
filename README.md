@@ -9,6 +9,18 @@ This is a standalone agent skill -- a plain Markdown file that any LLM agent can
 
 ---
 
+## Install
+
+```bash
+npx skills add FoundationalResearch/skills@macro-environment
+```
+
+Works with **Claude Code, Cursor, GitHub Copilot, Codex, Gemini, Windsurf**, and [20+ other agents](https://skills.sh).
+
+> Part of the [FoundationalResearch Skills](https://github.com/FoundationalResearch/skills) collection -- 14 professional financial analysis skills for AI agents.
+
+---
+
 ## What This Skill Does
 
 When a user asks about macroeconomic conditions, this skill guides the agent through a comprehensive, institutional-grade analysis framework:
@@ -56,7 +68,7 @@ The skill maps macro factors to sector-level impacts:
 
 ---
 
-## Installation
+## Also available on npm
 
 ```bash
 npm install @foundationalresearch/macroenvironment

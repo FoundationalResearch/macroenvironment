@@ -1,9 +1,6 @@
 ---
 name: macro-environment
 description: Macroeconomic analysis covering interest rates, GDP, inflation, employment, and their impact on markets and sectors
-metadata:
-  author: scrutari
-  version: "1.0"
 ---
 
 # Macro Environment Analysis
