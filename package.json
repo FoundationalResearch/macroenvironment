@@ -1,0 +1,18 @@
+{
+  "name": "@foundationalresearch/macroenvironment",
+  "version": "1.0.0",
+  "description": "Macro environment analysis skill — economic indicators, interest rates, inflation, and sector impact assessment for financial agents",
+  "keywords": ["ai-skill", "financial-analysis", "macroeconomics", "interest-rates", "inflation", "gdp", "fed", "economic-indicators", "llm", "claude", "cursor", "codex"],
+  "author": "FoundationalResearch",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/FoundationalResearch/macroenvironment.git"
+  },
+  "homepage": "https://github.com/FoundationalResearch/macroenvironment#readme",
+  "bugs": {
+    "url": "https://github.com/FoundationalResearch/macroenvironment/issues"
+  },
+  "files": ["SKILL.md", "README.md", "LICENSE"],
+  "type": "module"
+}
